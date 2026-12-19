@@ -107,6 +107,7 @@
       <xi:include href="./exams/exam1/se1j.ptx"/>
       <xi:include href="./exams/exam1/se1k.ptx"/>
       <xi:include href="./exams/exam1/se1l.ptx"/>
+      <xi:include href="./exams/exam1/se1m.ptx"/>
     </chapter>
 
     <chapter xml:id="sample-exams-2">
