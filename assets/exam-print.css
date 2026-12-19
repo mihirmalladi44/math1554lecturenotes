@@ -1,6 +1,3 @@
-
-Exam print
- · CSS
 /* Sample exams: match the density of the original PDF exams so each */
 /* exam prints on exactly 3 pages, with breaks where the PDF has them. */
 section[id^="sample-exam-"] .onepage { font-size: 0.94em; }
