@@ -1,0 +1,9 @@
+
+Exam print
+ · CSS
+/* Sample exams: match the density of the original PDF exams so each */
+/* exam prints on exactly 3 pages, with breaks where the PDF has them. */
+section[id^="sample-exam-"] .onepage { font-size: 0.94em; }
+section[id^="sample-exam-"] .onepage article.task { margin-top: 4px; }
+section[id^="sample-exam-"] .onepage article.exercise { margin-top: 12px; }
+section[id^="sample-exam-"] .onepage .sidebyside { margin-top: 8px; }

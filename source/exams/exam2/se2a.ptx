@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sample-exam-2a">
+  <title>Sample Exam 2A</title>
+  <introduction>
+    <p>
+      <em>Work done on scratch paper will not be graded. You don't need to show your work on pages 1 and 2 unless specified otherwise. Good luck on the exam! You got this!</em>
+    </p>
+  </introduction>
+  <page>
+    <p>
+      <term>N1</term> (0.5 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+    </p>
+    <exercise>
+      <statement>
+        <p>
+          (6 points) Indicate <term>true</term> if the statement is <term>true</term> (T), otherwise, indicate <term>false</term> (F).
+        </p>
+        <tabular>
+          <col width="88%"/><col width="6%"/><col width="6%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">T</cell><cell halign="center">F</cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) If <m>A</m> is <m>n \times n</m>, and <m>A\vec{x} = \vec{b}</m> has exactly one solution for every <m>\vec{b}</m> in <m>\mathbb{R}^n</m>, then <m>A</m> must be singular.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) <m>H = \{(x_1,x_2) \in \mathbb{R}^2 \mid x_1 + x_2 = 1\}</m> is a subspace.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) Any set of vectors that spans <m>\mathbb{R}^n</m> is a basis for <m>\mathbb{R}^n</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) Suppose <m>A, B, C, D</m> are invertible <m>2 \times 2</m> matrices, and <m>X</m> and <m>Y</m> are the <m>2 \times 4</m> matrices <m>X = (A\ B)</m>, <m>Y = (C\ D)</m>. Then <m>XY^T = AC^T + BD^T</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>e) If <m>A</m> has <m>m</m> rows and <m>n</m> columns, and <m>\text{rank}(A) = n</m>, then the columns of <m>A</m> are linearly independent.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>f) If <m>\text{Null}(A^T)</m> includes only the zero vector then <m>x \to Ax</m> is an onto linear transform.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+    <exercise>
+      <statement>
+        <p>
+          (4 points) Indicate whether the situations are <term>possible</term> (POS) or <term>impossible</term> (IMP).
+        </p>
+        <tabular>
+          <col width="88%"/><col width="6%"/><col width="6%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">POS</cell><cell halign="center">IMP</cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) <m>V</m> is a set of linearly independent vectors in <m>\mathbb{R}^3</m> that form a basis for the column space of an invertible <m>3 \times 3</m> matrix.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) <m>A</m> is an elementary matrix that is not triangular.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) <m>A</m> is an upper triangular matrix that is not in echelon form.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) Matrix <m>A</m> is <m>4 \times 5</m> and <m>\text{rank}(A) = 5</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+    <exercise>
+      <statement>
+        <p>
+          (2 points) Suppose that the set <m>V = \{\vec{v}_1, \vec{v}_2, \vec{v}_3\}</m> is a basis for subspace <m>S</m>. Indicate whether the following sets are a basis for subspace <m>S</m>. You do not need to show your work.
+        </p>
+        <tabular>
+          <col width="56%"/><col width="22%"/><col width="22%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">is a basis for <m>S</m></cell><cell halign="center">is not a basis for <m>S</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) <m>W = \{\vec{v}_1 + \vec{v}_2, \vec{v}_3\}</m></p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) <m>X = \{\vec{v}_1, \vec{v}_2, \vec{v}_3, \vec{0}\}</m></p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) <m>Y = \{\vec{v}_1 + \vec{v}_2, \vec{v}_2, \vec{v}_3\}</m></p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) <m>Z = \{\vec{v}_1, 2\vec{v}_2, 3\vec{v}_3\}</m></p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+  </page>
+  <page>
+    <exercise>
+      <statement>
+        <p>
+          (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </statement>
+    </exercise>
+    <exercise>
+      <introduction>
+        <p>
+          (8 points) Fill in the blanks. You do not need to show your work.
+        </p>
+      </introduction>
+      <task>
+        <p>
+          Suppose that we want to reflect points in <m>\mathbb{R}^2</m> across the line <m>x_1 = 4</m>. Using homogeneous coordinates we can use a transform of the form <m>T(\vec{x}) = A\vec{x}</m>, where <m>\vec{x} \in \mathbb{R}^3</m> and <m>A</m> is
+        </p>
+        <p>
+          <me>A = \begin{pmatrix} 1 &amp; 0 &amp; a_1 \\ 0 &amp; 1 &amp; a_2 \\ 0 &amp; 0 &amp; a_3 \end{pmatrix} \begin{pmatrix} b_1 &amp; b_2 &amp; 0 \\ b_3 &amp; b_4 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix} \begin{pmatrix} 1 &amp; 0 &amp; c_1 \\ 0 &amp; 1 &amp; c_2 \\ 0 &amp; 0 &amp; c_3 \end{pmatrix}</me>
+        </p>
+        <p>
+          Then <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>b_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>b_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>c_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>c_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          <m>A = \begin{pmatrix} 2 &amp; 6 \\ 2 &amp; 6 \end{pmatrix}</m> is row equivalent to <m>E = \begin{pmatrix} 1 &amp; 3 \\ 0 &amp; 0 \end{pmatrix}</m>. A basis for <m>\text{Col}A</m> is <m>\vec{x} = \begin{pmatrix} 1 \\ k \end{pmatrix}</m>, where <m>k =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          The dimension of the subspace <m>\{\vec{x} \in \mathbb{R}^4 \mid x_1 - x_3 = 0\}</m> is <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>. An example of a vector in the subspace is <m>\vec{v} = (3\ 4\ h\ k)^T</m>, where <m>h =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          Matrix <m>A</m> is <m>2 \times 2</m>, <m>\text{Col}A</m> is the line <m>x_1 = 2x_2</m>, <m>\text{Null}A</m> is the line <m>x_1 = -x_2</m>, then <m>A = \begin{pmatrix} a_1 &amp; a_2 \\ a_3 &amp; a_4 \end{pmatrix}</m> where <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_3 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_4 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          If <m>A</m> is <m>2 \times 3</m> and is in RREF, and <m>\vec{x} = \begin{pmatrix} 2 &amp; 3 &amp; -1 \end{pmatrix}^T</m> spans <m>\text{Null}A</m>, then <m>A = \begin{pmatrix} a_1 &amp; a_2 &amp; a_3 \\ a_4 &amp; a_5 &amp; a_6 \end{pmatrix}</m> where <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_3 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_4 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_5 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_6 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          If <m>\mathbf{v}_1 = \begin{pmatrix} 1 \\ 2 \\ 1 \end{pmatrix}</m>, <m>\mathbf{v}_2 = \begin{pmatrix} 3 \\ 0 \\ 2 \end{pmatrix}</m>, <m>\mathcal{B} = \{\mathbf{v}_1, \mathbf{v}_2\}</m>, <m>[\mathbf{y}]_{\mathcal{B}} = \begin{pmatrix} 2 \\ 3 \end{pmatrix}</m>, then <m>\mathbf{y} = \begin{pmatrix} \phantom{000} \\ \phantom{000} \\ \phantom{000} \end{pmatrix}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          Suppose <m>A = \begin{pmatrix} 2 &amp; 4 \\ 2 &amp; 5 \end{pmatrix}</m> and <m>A^{-1} = \begin{pmatrix} a_1 &amp; a_2 \\ a_3 &amp; a_4 \end{pmatrix}</m>. Then <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_3 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_4 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          If <m>A</m> is <m>2 \times 2</m> and <m>A^2 = I</m>, then <m>(A - I)(A + I) = \begin{pmatrix} a_1 &amp; a_2 \\ a_3 &amp; a_4 \end{pmatrix}</m> where <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_3 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_4 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+    </exercise>
+  </page>
+  <page>
+    <exercise>
+      <statement>
+        <p>
+          (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </statement>
+    </exercise>
+    <exercise>
+      <statement>
+        <p>
+          (2 points) Suppose <m>A = \begin{pmatrix} 1 &amp; -1 \\ 2 &amp; -2 \end{pmatrix}</m>. On the grids below, sketch a) <m>\text{Col}A</m>, and b) <m>\text{Null}A</m>. You do not need to show your work.
+        </p>
+        <sidebyside widths="5% 20% 6% 20%" margins="auto">
+          <p>(a)</p>
+          <image width="100%">
+            <prefigure label="2a-grid1a" xmlns="https://prefigure.org">
+              <diagram dimensions="(300,300)" margins="5">
+                <coordinates bbox="(-4,-4,4,4)">
+                  <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>
+                </coordinates>
+              </diagram>
+            </prefigure>
+          </image>
+          <p>(b)</p>
+          <image width="100%">
+            <prefigure label="2a-grid1b" xmlns="https://prefigure.org">
+              <diagram dimensions="(300,300)" margins="5">
+                <coordinates bbox="(-4,-4,4,4)">
+                  <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>
+                </coordinates>
+              </diagram>
+            </prefigure>
+          </image>
+        </sidebyside>
+      </statement>
+    </exercise>
+    <exercise workspace="3in">
+      <statement>
+        <p>
+          (2 points) Construct the LU factorization of <m>A</m>. Clearly indicate which matrices are <m>L</m> and <m>U</m>, and please show your work.
+        </p>
+        <p>
+          <me>A = \begin{pmatrix} 1 &amp; 3 &amp; 2 &amp; 6 \\ 2 &amp; 8 &amp; 8 &amp; 11 \\ 5 &amp; 17 &amp; 14 &amp; 32 \end{pmatrix}</me>
+        </p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

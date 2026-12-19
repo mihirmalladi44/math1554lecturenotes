@@ -93,7 +93,37 @@
 
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>
+            <chapter xml:id="sample-exams-1">
+      <title>Sample Exams 1</title>
+      <xi:include href="./exams/exam1/se1a.ptx"/>
+      <xi:include href="./exams/exam1/se1b.ptx"/>
+      <xi:include href="./exams/exam1/se1c.ptx"/>
+      <xi:include href="./exams/exam1/se1d.ptx"/>
+      <xi:include href="./exams/exam1/se1e.ptx"/>
+      <xi:include href="./exams/exam1/se1f.ptx"/>
+      <xi:include href="./exams/exam1/se1g.ptx"/>
+      <xi:include href="./exams/exam1/se1h.ptx"/>
+      <xi:include href="./exams/exam1/se1i.ptx"/>
+      <xi:include href="./exams/exam1/se1j.ptx"/>
+      <xi:include href="./exams/exam1/se1k.ptx"/>
+      <xi:include href="./exams/exam1/se1l.ptx"/>
+    </chapter>
 
+    <chapter xml:id="sample-exams-2">
+      <title>Sample Exams 2</title>
+      <xi:include href="./exams/exam2/se2a.ptx"/>
+      <xi:include href="./exams/exam2/se2b.ptx"/>
+    </chapter>
+
+    <chapter xml:id="sample-exams-3">
+      <title>Sample Exams 3</title>
+      <p>Coming soon.</p>
+    </chapter>
+
+    <chapter xml:id="sample-final-exams">
+      <title>Sample Final Exams</title>
+      <p>Coming soon.</p>
+    </chapter>
     <chapter xml:id="handouts">
       <title>Handouts</title>
       <!-- Include handouts -->

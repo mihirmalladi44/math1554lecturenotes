@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sample-exam-1h">
+  <title>Sample Exam 1H</title>
+  <introduction>
+    <p>
+      <em>Work done on scratch paper will not be graded. You don't need to show your work on pages 1 and 2.</em>
+    </p>
+  </introduction>
+  <page>
+    <p>
+      <term>N1)</term> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+    </p>
+    <exercise>
+      <statement>
+        <p>
+          (5 points) Indicate whether the situations are <term>possible</term> or <term>impossible</term>.
+        </p>
+        <tabular>
+          <col width="76%"/><col width="12%"/><col width="12%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">possible</cell><cell halign="center">impossible</cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) <m>A</m> is a <m>3 \times 4</m> matrix with pivots in every column.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) <m>A</m> is a <m>4 \times 7</m> matrix that has 4 pivotal columns and the columns of <m>A</m> are linearly independent.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) Vector <m>\mathbf{b} \neq \mathbf{0}</m>, and a solution of the linear system <m>A\mathbf{x} = \mathbf{b}</m> is <m>\mathbf{x} = \mathbf{0}</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) <m>T(\vec{x}) = A\vec{x}</m> is a one-to-one linear transform and the columns of <m>A</m> are linearly independent.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>e) <m>T(\vec{x}) = A\vec{x}</m> is an onto linear transform, <m>A</m> is <m>4 \times 12</m>, <m>\vec{b}</m> is a vector that is in the co-domain of the transform but not the range of the transform.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+    <exercise>
+      <statement>
+        <p>
+          (7 points) Indicate <term>true</term> if the statement is true, otherwise, indicate <term>false</term>.
+        </p>
+        <tabular>
+          <col width="88%"/><col width="6%"/><col width="6%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">true</cell><cell halign="center">false</cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) The transform <m>T(x_1,x_2) = (x_1, 0)</m> is a linear transform.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) If the system <m>A\vec{x} = \vec{b}</m> is inconsistent for some <m>\vec{b} \in \mathbb{R}^m</m>, then the transform <m>T(\vec{x}) = A\vec{x}</m> is not onto.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) If the columns of the <m>4 \times 3</m> matrix <m>A</m> are <m>\vec{a}_k</m> for <m>k = 1, 2, 3</m>, then there are exactly three vectors in <m>\text{Span}\{\vec{a}_1, \vec{a}_2, \vec{a}_3\}</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) Matrix <m>A</m> is <m>4 \times 3</m> and the columns of <m>A</m> are <m>\vec{a}_1</m>, <m>\vec{a}_2</m>, <m>\vec{a}_3</m>. If <m>\vec{a}_3 = c_1\vec{a}_1 + c_2\vec{a}_2</m> for non-zero constants <m>c_1</m> and <m>c_2</m>, then the columns of <m>A</m> are linearly dependent.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>e) Suppose that <m>\vec{b}</m> is in <m>\mathbb{R}^m</m> and the columns of matrix <m>A</m> are <m>\vec{a}_i</m> for <m>i = 1, 2, \ldots, n</m>. If there exist scalars <m>c_1, c_2, \ldots, c_n</m> so that <m>\displaystyle\sum_{i=1}^{n} c_i\vec{a}_i = \vec{b}</m>, then the linear system <m>A\vec{x} = \vec{b}</m> is consistent.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>f) If an <m>m \times n</m> matrix <m>A</m> has a pivot in every column, then the system <m>A\vec{x} = \vec{b}</m> must be consistent for all <m>\vec{b} \in \mathbb{R}^m</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>g) If two matrices are row equivalent, they must have the same number of nonzero rows in their RREF.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+  </page>
+  <page>
+    <p>
+      <term>N2)</term> [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>.
+    </p>
+    <exercise>
+      <statement>
+        <p>
+          (2 points) Suppose <m>A = \begin{pmatrix} 2 &amp; -2 \\ 1 &amp; -1 \end{pmatrix}</m>, <m>\vec{b} = \begin{pmatrix} 4 \\ 2 \end{pmatrix}</m>. On the grids below, sketch a) the span of the columns of <m>A</m>, and b) the solution set of <m>A\vec{x} = \vec{b}</m>. You do not need to show your work.
+        </p>
+        <sidebyside widths="5% 20% 6% 20%" margins="auto">
+          <p>(a)</p>
+          <image width="100%">
+            <prefigure label="1h-grid1a" xmlns="https://prefigure.org">
+              <diagram dimensions="(300,300)" margins="5">
+                <coordinates bbox="(-4,-4,4,4)">
+                  <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>
+                </coordinates>
+              </diagram>
+            </prefigure>
+          </image>
+          <p>(b)</p>
+          <image width="100%">
+            <prefigure label="1h-grid1b" xmlns="https://prefigure.org">
+              <diagram dimensions="(300,300)" margins="5">
+                <coordinates bbox="(-4,-4,4,4)">
+                  <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>
+                </coordinates>
+              </diagram>
+            </prefigure>
+          </image>
+        </sidebyside>
+      </statement>
+    </exercise>
+    <exercise>
+      <introduction>
+        <p>
+          (7 points) Fill in the blanks. You do not need to justify your reasoning.
+        </p>
+      </introduction>
+      <task>
+        <p>
+          If <m>A</m> is <m>2 \times 2</m> and <m>T_A(\vec{x}) = A\vec{x}</m> is a linear transform that first projects points in <m>\mathbb{R}^2</m> onto the <m>x_2</m>-axis, then rotates them by <m>\pi/2</m> radians counterclockwise about the origin, <m>A = \begin{pmatrix} a_1 &amp; a_2 \\ a_3 &amp; a_4 \end{pmatrix}</m> where <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_3 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m> and <m>a_4 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          Matrix <m>A</m> is <m>2 \times 2</m>, is in RREF, has linearly dependent columns, and every entry of <m>A</m> is either 1 or 0. How many different matrices can you construct that meet all of these criteria? <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>
+        </p>
+      </task>
+      <task>
+        <p>
+          If the linear mapping <m>T_A(\vec{x}) = A\vec{x}</m>, where <m>T_A : \mathbb{R}^4 \to \mathbb{R}^n</m>, is one-to-one and onto, then <m>n =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>A</m> has exactly <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m> pivots, the domain of <m>T_A</m> is <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, and the co-domain of <m>T_A</m> is <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, and the range of <m>T_A</m> is <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          Suppose <m>A</m> is <m>5 \times 8</m>, the linear system <m>A\vec{x} = \vec{b}</m> is consistent, and the parametric vector form of the solution set is
+        </p>
+        <p>
+          <me>\vec{x} = x_2\vec{v}_1 + x_6\vec{v}_2 + x_8\vec{v}_3.</me>
+        </p>
+        <p>
+          Then each <m>\vec{v}_i</m> has <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m> entries, and <m>\vec{b}</m> has <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m> entries.
+        </p>
+      </task>
+      <task>
+        <p>
+          If the span of the columns of <m>A = \begin{pmatrix} 1 &amp; 0 &amp; 5 \\ 0 &amp; 6 &amp; 12 \\ 1 &amp; 4 &amp; k \end{pmatrix}</m> is a plane, then <m>k =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          The linear system whose augmented matrix is <m>\left(\begin{array}{cc|c} 1 &amp; 2 &amp; 1 \\ 6 &amp; k &amp; 1 \end{array}\right)</m> is inconsistent when <m>k =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>. The point <m>(-1,1)</m> will be the unique solution to the system when <m>k =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          Suppose <m>T(\vec{x})</m> is a linear transformation <m>T : \mathbb{R}^2 \to \mathbb{R}^2</m>, and <m>\vec{e}_1</m> and <m>\vec{e}_2</m> are the standard vectors in <m>\mathbb{R}^2</m>. If <m>T(\vec{e}_1) = \begin{pmatrix} 1 \\ 4 \end{pmatrix}</m>, <m>T(\vec{e}_2) = \begin{pmatrix} 3 \\ -2 \end{pmatrix}</m>, and <m>\vec{u} = \begin{pmatrix} 2 \\ 1 \end{pmatrix}</m>, then <m>T(\vec{u}) = \begin{pmatrix} a \\ b \end{pmatrix}</m>, where <m>a =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>b =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+    </exercise>
+  </page>
+  <page>
+    <p>
+      <term>N3)</term> [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>.
+    </p>
+    <exercise>
+      <statement>
+        <p>
+          (2 points) Suppose <m>\vec{v}_1, \vec{v}_2</m> are non-zero vectors in <m>\mathbb{R}^n</m>, and that <m>\vec{v}_1</m> and <m>\vec{v}_2</m> span a plane. Then <m>S = \text{Span}\{\vec{v}_1, \vec{v}_2\}</m> is equal to which of the sets below? You do not need to show your work.
+        </p>
+        <tabular>
+          <col width="56%"/><col width="22%"/><col width="22%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">equal to <m>S</m></cell><cell halign="center">not equal to <m>S</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) <m>W = \text{Span}\{\vec{v}_1, \vec{v}_2, \vec{0}\}</m></p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) <m>U = \text{Span}\{\vec{v}_1, \vec{v}_2, \vec{v}_1 + 12\vec{v}_2\}</m></p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) <m>X = \text{Span}\{\vec{v}_1 + \vec{v}_2, -\vec{v}_1 - \vec{v}_2\}</m></p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) <m>Y = \text{Span}\{\vec{v}_1 + \vec{v}_2, \vec{v}_2\}</m></p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+    <exercise workspace="3in">
+      <statement>
+        <p>
+          (2 points) Suppose transform <m>T = T(\vec{x}) = A\vec{x}</m> where <m>A</m> is defined below. Determine all possible values of <m>k</m> so that there is a vector <m>\vec{x}</m> whose image under <m>T</m> is <m>\vec{b}</m>. Please show your work.
+        </p>
+        <p>
+          <me>A = \begin{pmatrix} 1 &amp; 2 \\ 2 &amp; 1 \\ 1 &amp; -3 \end{pmatrix}, \quad b = \begin{pmatrix} 5 \\ 4 \\ k \end{pmatrix}</me>
+        </p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

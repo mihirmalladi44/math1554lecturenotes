@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sample-exam-1g">
+  <title>Sample Exam 1G</title>
+  <introduction>
+    <p>
+      <em>Work done on scratch paper will not be graded. You don't need to show your work on pages 1 and 2.</em>
+    </p>
+  </introduction>
+  <page>
+    <p>
+      <term>N1)</term> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+    </p>
+    <exercise>
+      <statement>
+        <p>
+          (7 points) Indicate <term>true</term> if the statement is true, otherwise, indicate <term>false</term>.
+        </p>
+        <tabular>
+          <col width="88%"/><col width="6%"/><col width="6%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">true</cell><cell halign="center">false</cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) The transform <m>T(x_1,x_2) = (x_1 + 2x_2, x_2)</m> is a linear transform.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) If <m>A</m> is a <m>5 \times 3</m> matrix, then the transformation <m>T(\vec{x}) = A\vec{x}</m> is not onto.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) If the linear system <m>A\vec{x} = \vec{b}</m> is consistent, then <m>\vec{b}</m> must be in the span of the columns of matrix <m>A</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) If every column of an <m>m \times n</m> matrix <m>A</m> is pivotal and the columns of <m>A</m> are <m>\vec{a}_i</m>, then <m>\displaystyle\sum_{i=1}^{n} c_i\vec{a}_i = \vec{0}</m> only when <m>c_i = 0</m> for all <m>i = 1, 2, \ldots, n</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>e) If the columns of an <m>m \times n</m> matrix <m>A</m> span <m>\mathbb{R}^m</m>, then the matrix equation <m>A\vec{x} = \vec{b}</m> must have a unique solution for every <m>\vec{b} \in \mathbb{R}^m</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>f) If a homogeneous system <m>A\vec{x} = \vec{0}</m> has more unknowns than equations, then it must have a nontrivial solution.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>g) If the augmented matrices <m>(A \mid \vec{b})</m> and <m>(B \mid \vec{c})</m> are row equivalent, then the systems <m>A\vec{x} = \vec{b}</m> and <m>B\vec{x} = \vec{c}</m> share the exact same solution set.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+    <exercise>
+      <statement>
+        <p>
+          (5 points) Indicate whether the situations are <term>possible</term> or <term>impossible</term>.
+        </p>
+        <tabular>
+          <col width="76%"/><col width="12%"/><col width="12%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">possible</cell><cell halign="center">impossible</cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) <m>2 \times 2</m> matrices <m>A</m> and <m>B</m> are row equivalent. The columns of <m>A</m> span the line <m>x_1 = x_2</m>, and the columns of <m>B</m> span the <m>x_1</m>-axis.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) A set of vectors <m>\{\vec{v}_i\}</m> for <m>i = 1, 2, \ldots, n</m> are linearly independent, and <m>\displaystyle\sum_{i=1}^{n} c_i\vec{v}_i = \vec{0}</m> for <m>c_i = 1</m> for <m>i = 1, 2, 3, \ldots, n</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) The linear system <m>A\mathbf{x} = \mathbf{0}</m> has at least one free variable and every column of <m>A</m> is pivotal.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) <m>T(\vec{x}) = A\vec{x}</m> is a one-to-one linear transform, <m>A</m> is <m>4 \times 3</m>, and <m>A\vec{x} = \vec{b}</m> is inconsistent for some <m>\vec{b} \in \mathbb{R}^4</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>e) <m>T(\vec{x}) = A\vec{x}</m> is a linear transform, <m>\vec{x}</m> is a vector that is in the domain of the transform, but <m>\vec{x}</m> is also in the range of the transform. In other words, <m>T(\vec{x}) = A\vec{x} = \vec{x}</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+  </page>
+  <page>
+    <p>
+      <term>N2)</term> [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>.
+    </p>
+    <exercise>
+      <introduction>
+        <p>
+          (7 points) Fill in the blanks. You do not need to justify your reasoning.
+        </p>
+      </introduction>
+      <task>
+        <p>
+          If <m>A</m> is <m>2 \times 2</m> and <m>T_A(\vec{x}) = A\vec{x}</m> first projects points onto the line <m>x_2 = -x_1</m>, then rotates them by <m>\pi/2</m> clockwise, then <m>A = \begin{pmatrix} a_1 &amp; a_2 \\ a_3 &amp; a_4 \end{pmatrix}</m> where <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_3 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_4 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          <m>A</m> is a <m>2 \times 3</m> non-zero matrix that is in RREF, <m>A</m> has exactly one pivot column, and every entry of <m>A</m> is either 1 or 0. How many different matrices can you construct that meet all of these criteria, if any? If there are no such matrices, you can write NONE. <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>
+        </p>
+      </task>
+      <task>
+        <p>
+          <m>T(\vec{x})</m> is a linear transform <m>T : \mathbb{R}^2 \to \mathbb{R}^2</m>. If <m>T</m> maps <m>\vec{u} \in \mathbb{R}^2</m> into <m>\begin{pmatrix} 3 \\ 4 \end{pmatrix}</m>, and <m>T</m> maps <m>v \in \mathbb{R}^2</m> into <m>\begin{pmatrix} 2 \\ 9 \end{pmatrix}</m> then the image under <m>T</m> of <m>\vec{u} + 2\vec{v}</m> is <m>\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}</m>, where <m>c_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>c_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          If <m>A</m> is a <m>3 \times 8</m> matrix, <m>b \in \mathbb{R}^3</m> is in the span of the columns of <m>A</m>, <m>A</m> has exactly 2 pivots, and <m>x \in \mathbb{R}^8</m>, then how many free variables does <m>Ax = b</m> have? <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>
+        </p>
+      </task>
+      <task>
+        <p>
+          If <m>k =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m> then the span of the columns of <m>A = \begin{pmatrix} k &amp; 2 \\ 3 &amp; 12 \end{pmatrix}</m> is a line.
+        </p>
+      </task>
+      <task>
+        <p>
+          The linear system whose augmented matrix is <m>\left(\begin{array}{cc|c} 1 &amp; 1 &amp; 2 \\ 4 &amp; k &amp; 1 \end{array}\right)</m> is inconsistent when <m>k =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>. The point <m>(1,1)</m> will be the unique solution to the system when <m>k =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          <m>A = \begin{pmatrix} 1 &amp; -2 \\ 0 &amp; 0 \end{pmatrix}</m> and <m>B = \begin{pmatrix} 1 &amp; -2 \\ 21 &amp; k \end{pmatrix}</m> are row equivalent when <m>k =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>. The linear system <m>A\vec{x} = \vec{0}</m> has the solution <m>\vec{x} = \begin{pmatrix} 4 \\ h \end{pmatrix}</m> when <m>h =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+    </exercise>
+    <exercise>
+      <statement>
+        <p>
+          (2 points) Suppose <m>A = \begin{pmatrix} 1 &amp; -1 \\ 2 &amp; -2 \end{pmatrix}</m>. On the grids below, sketch a) the span of the columns, and b) the solution set of <m>Ax = 0</m>. You do not need to show your work.
+        </p>
+        <sidebyside widths="5% 20% 6% 20%" margins="auto">
+          <p>(a)</p>
+          <image width="100%">
+            <prefigure label="1g-grid1a" xmlns="https://prefigure.org">
+              <diagram dimensions="(300,300)" margins="5">
+                <coordinates bbox="(-4,-4,4,4)">
+                  <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>
+                </coordinates>
+              </diagram>
+            </prefigure>
+          </image>
+          <p>(b)</p>
+          <image width="100%">
+            <prefigure label="1g-grid1b" xmlns="https://prefigure.org">
+              <diagram dimensions="(300,300)" margins="5">
+                <coordinates bbox="(-4,-4,4,4)">
+                  <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>
+                </coordinates>
+              </diagram>
+            </prefigure>
+          </image>
+        </sidebyside>
+      </statement>
+    </exercise>
+  </page>
+  <page>
+    <p>
+      <term>N3)</term> [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>.
+    </p>
+    <exercise workspace="2in">
+      <statement>
+        <p>
+          (2 points) Write down the solutions to <m>A\vec{x} = \vec{b}</m> in parametric vector form. You do not need to show your work.
+        </p>
+        <p>
+          <me>A = \begin{pmatrix} 1 &amp; 0 &amp; -3 &amp; 2 &amp; 1 \\ 0 &amp; 1 &amp; -2 &amp; 1 &amp; -2 \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}, \quad \vec{b} = \begin{pmatrix} -2 \\ 3 \\ 0 \end{pmatrix}</me>
+        </p>
+      </statement>
+    </exercise>
+    <exercise workspace="3in">
+      <statement>
+        <p>
+          (2 points) Construct a linear system and use row reductions to determine a non-zero choice of <m>a, b, c</m> so that the circle below passes through the points <m>P(0,0)</m>, <m>Q(0,-2)</m>, and <m>R(1,-1)</m>. Please show your work.
+        </p>
+        <p>
+          <me>a(x^2 + y^2) + by + c = 0</me>
+        </p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

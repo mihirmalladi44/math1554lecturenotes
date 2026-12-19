@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sample-exam-2b">
+  <title>Sample Exam 2B</title>
+  <introduction>
+    <p>
+      <em>Work done on scratch paper will not be graded. You don't need to show your work on pages 1 and 2 unless specified otherwise. Good luck on the exam! You got this!</em>
+    </p>
+  </introduction>
+  <page>
+    <p>
+      <term>N1</term> (0.5 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+    </p>
+    <exercise>
+      <statement>
+        <p>
+          (6 points) Indicate <term>true</term> if the statement is <term>true</term> (T), otherwise, indicate <term>false</term> (F).
+        </p>
+        <tabular>
+          <col width="88%"/><col width="6%"/><col width="6%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">T</cell><cell halign="center">F</cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) If <m>A</m> is <m>n \times n</m> and invertible, then <m>A</m> must be row equivalent to the identity matrix.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) <m>H = \left\{ \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} \in \mathbb{R}^2 \mid x_1 \geq x_2 \right\}</m> is a subspace.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) If <m>S</m> is a subspace of <m>\mathbb{R}^n</m>, and <m>U = \{\vec{v}_1, \vec{v}_2\}</m> is a basis for <m>S</m>, then <m>V = \{\vec{v}_1, \vec{v}_1 + \vec{v}_2\}</m> is also a basis for <m>S</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) Suppose <m>A, B, C, D</m> are <m>2 \times 2</m> matrices, and <m>X</m> and <m>Y</m> are the <m>2 \times 4</m> matrices <m>X = (A\ B)</m>, <m>Y = (C\ D)</m>. Then <m>XY^T = C^TA + D^TB</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>e) If <m>A</m> is <m>7 \times 5</m>, and <m>\text{rank}(A) = 5</m>, then the columns of <m>A</m> are linearly independent.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>f) If matrix <m>A</m> is <m>4 \times 3</m> and <m>\vec{0}</m> is the zero vector in <m>\mathbb{R}^4</m>, then the set of solutions to <m>A\vec{x} = \vec{0}</m> is a subspace of <m>\mathbb{R}^4</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+    <exercise>
+      <statement>
+        <p>
+          (4 points) Indicate whether the situations are <term>possible</term> (POS) or <term>impossible</term> (IMP).
+        </p>
+        <tabular>
+          <col width="88%"/><col width="6%"/><col width="6%"/>
+          <row header="yes" bottom="minor"><cell/><cell halign="center">POS</cell><cell halign="center">IMP</cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>a) <m>V</m> is a non-empty set of linearly independent vectors in <m>\mathbb{R}^3</m> that form a basis for the null space of an invertible <m>3 \times 3</m> matrix.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>b) <m>A</m>, <m>B</m>, and <m>C</m> are <m>2 \times 2</m> invertible matrices, <m>AB = AC</m>, and <m>B \neq C</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>c) <m>A</m> and <m>B</m> are <m>2 \times 2</m> non-zero matrices, <m>A \neq B</m>, and the product <m>AB</m> is the <m>2 \times 2</m> zero matrix.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row><cell></cell><cell></cell><cell></cell></row>
+          <row><cell><p>d) Matrix <m>A</m> has dimensions <m>5 \times 7</m>, <m>\text{rank}A = 6</m>, <m>\dim(\text{Null}A) = 1</m>.</p></cell><cell halign="center"><m>\bigcirc</m></cell><cell halign="center"><m>\bigcirc</m></cell></row>
+          <row bottom="minor"><cell></cell><cell></cell><cell></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+    <exercise workspace="2in">
+      <statement>
+        <p>
+          (2 points) Suppose <m>H</m> is the subspace <m>\{\vec{x} \in \mathbb{R}^6 \mid x_1 - 2x_4 - x_6 = 0, x_2 - x_3 = 0, x_5 = 0\}</m>. State a basis for <m>H</m>. You do not need to show your work.
+        </p>
+      </statement>
+    </exercise>
+  </page>
+  <page>
+    <exercise>
+      <statement>
+        <p>
+          (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </statement>
+    </exercise>
+    <exercise>
+      <introduction>
+        <p>
+          (8 points) Fill in the blanks. You do not need to show your work.
+        </p>
+      </introduction>
+      <task>
+        <p>
+          If <m>A</m> has LU factorization <m>A = LU</m>, where <m>U = \begin{pmatrix} 2 &amp; 0 \\ 0 &amp; 3 \end{pmatrix}</m>, and the solution to <m>L\vec{y} = \begin{pmatrix} 6 \\ 12 \end{pmatrix}</m> is <m>\vec{y} = \begin{pmatrix} -2 \\ 27 \end{pmatrix}</m>, then the solution to <m>A\vec{x} = \begin{pmatrix} 6 \\ 12 \end{pmatrix}</m> is <m>\vec{x} = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}</m>, where <m>x_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>x_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          Suppose <m>A</m>, <m>B</m>, and <m>C</m> are <m>2 \times 2</m> matrices, <m>A = BC</m>, and <m>\text{Null}B</m> is the line <m>x_1 = 0</m>. If the transform <m>x \to C\vec{x}</m> rotates vectors clockwise by <m>\pi/2</m> radians about the origin, then <m>\text{Null}A</m> is spanned by <m>\vec{y} = \begin{pmatrix} y_1 \\ y_2 \end{pmatrix}</m> where <m>y_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m> and <m>y_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>. Please use numbers for <m>y_1</m> and <m>y_2</m> (not variables).
+        </p>
+      </task>
+      <task>
+        <p>
+          The dimension of the column space of <m>A = \begin{pmatrix} 1 &amp; 0 &amp; 1 \\ 0 &amp; 1 &amp; 1 \\ 1 &amp; 1 &amp; 2 \end{pmatrix}</m> is <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          Matrix <m>A</m> is <m>2 \times 2</m>, <m>\text{Col}A</m> is spanned by <m>\begin{pmatrix} 1 \\ 2 \end{pmatrix}</m>, <m>\text{Null}A</m> is the line <m>x_1 = -x_2</m>, then <m>A = \begin{pmatrix} a_1 &amp; a_2 \\ a_3 &amp; a_4 \end{pmatrix}</m> where <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_3 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_4 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          If <m>A</m> is <m>2 \times 3</m> and is in RREF, and <m>\vec{x} = \begin{pmatrix} 1 &amp; 4 &amp; -2 \end{pmatrix}^T</m> spans <m>\text{Null}A</m>, then <m>A = \begin{pmatrix} a_1 &amp; a_2 &amp; a_3 \\ a_4 &amp; a_5 &amp; a_6 \end{pmatrix}</m> where <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_3 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_4 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_5 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_6 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          Suppose <m>\mathbf{v}_1 = \begin{pmatrix} 1 \\ 2 \end{pmatrix}</m>, <m>\mathbf{v}_2 = \begin{pmatrix} 3 \\ 0 \end{pmatrix}</m>, <m>\mathbf{y} = \begin{pmatrix} 9 \\ 6 \end{pmatrix}</m>, and <m>\mathcal{B} = \{\mathbf{v}_1, \mathbf{v}_2\}</m>. The <m>\mathcal{B}</m>-coordinate vector of <m>\mathbf{y}</m> is <m>[\mathbf{y}]_{\mathcal{B}} = \begin{pmatrix} c_1 \\ c_2 \end{pmatrix}</m> where <m>c_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m> and <m>c_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          Suppose <m>A = \begin{pmatrix} 1 &amp; 2 \\ 3 &amp; 5 \end{pmatrix}</m> and <m>A^{-1} = \begin{pmatrix} a_1 &amp; a_2 \\ a_3 &amp; a_4 \end{pmatrix}</m>. Then <m>a_1 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_2 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_3 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>, <m>a_4 =</m> <m>\fbox{\phantom{\rule{3em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </task>
+      <task>
+        <p>
+          <m>A = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 2 \end{pmatrix}</m>, <m>B = \begin{pmatrix} k &amp; 1 \\ 0 &amp; 3 \end{pmatrix}</m>. The values of <m>k</m> such that <m>AB = BA</m> are <m>k =</m> <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>. If there are no such values, you can write NONE.
+        </p>
+      </task>
+    </exercise>
+  </page>
+  <page>
+    <exercise>
+      <statement>
+        <p>
+          (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, last name: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>, the remaining digits of your GTID: <m>\fbox{9}\fbox{0}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}\fbox{\phantom{0}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{8em}{0pt}}\rule{0pt}{1.4ex}}</m>.
+        </p>
+      </statement>
+    </exercise>
+    <exercise>
+      <statement>
+        <p>
+          (2 points) Suppose <m>A = \begin{pmatrix} 2 &amp; -1 \\ -2 &amp; 1 \end{pmatrix}</m>. Sketch a) <m>\text{Col}(A^T)</m> b) <m>\text{Null}(A^T)</m> on the grids below. You do not need to show your work.
+        </p>
+        <sidebyside widths="5% 20% 6% 20%" margins="auto">
+          <p>(a)</p>
+          <image width="100%">
+            <prefigure label="2b-grid1a" xmlns="https://prefigure.org">
+              <diagram dimensions="(300,300)" margins="5">
+                <coordinates bbox="(-4,-4,4,4)">
+                  <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>
+                </coordinates>
+              </diagram>
+            </prefigure>
+          </image>
+          <p>(b)</p>
+          <image width="100%">
+            <prefigure label="2b-grid1b" xmlns="https://prefigure.org">
+              <diagram dimensions="(300,300)" margins="5">
+                <coordinates bbox="(-4,-4,4,4)">
+                  <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>
+                </coordinates>
+              </diagram>
+            </prefigure>
+          </image>
+        </sidebyside>
+      </statement>
+    </exercise>
+    <exercise>
+      <introduction>
+        <p>
+          (2 points) Matrix <m>A</m> and its echelon form are below. Construct a basis for <m>\text{Col}A</m> and a basis for <m>\text{Null}A</m>.
+        </p>
+        <p>
+          <me>A = \begin{pmatrix} 1 &amp; 0 &amp; -2 &amp; 2 &amp; -19 \\ 1 &amp; 0 &amp; -2 &amp; 2 &amp; -19 \\ 3 &amp; 0 &amp; -6 &amp; 1 &amp; -17 \\ 0 &amp; 0 &amp; 0 &amp; 1 &amp; -8 \end{pmatrix} \sim \begin{pmatrix} 1 &amp; 0 &amp; -2 &amp; 0 &amp; -3 \\ 0 &amp; 0 &amp; 0 &amp; 1 &amp; -8 \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}</me>
+        </p>
+      </introduction>
+      <task workspace="2in">
+        <p>
+          State a basis for <m>\text{Col}A</m>. You do not need to show your work.
+        </p>
+      </task>
+      <task workspace="2in">
+        <p>
+          Give a basis for <m>\text{Null}A</m>. You do not need to show your work.
+        </p>
+      </task>
+    </exercise>
+  </page>
+</worksheet>
